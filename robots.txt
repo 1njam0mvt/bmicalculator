@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
 User-agent: GPTBot
@@ -25,4 +25,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://bmicalculatoronlinefree.com/sitemap.xml

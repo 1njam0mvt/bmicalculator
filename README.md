@@ -1,4 +1,4 @@
-# BMI Calculator website: setup guide
+﻿# BMI Calculator website: setup guide
 
 A complete static website. No build step, no database, no installs. Total **33 files**.
 
@@ -6,7 +6,7 @@ A complete static website. No build step, no database, no installs. Total **33 f
 1. **Unzip** this folder.
 2. **Set your domain** (needed for SEO tags). In a terminal inside the folder run:
    `python3 set-domain.py yourdomain.com`
-   (No Python? Open each `.html`, `sitemap.xml`, `robots.txt`, `llms.txt` and `docs/SEO-PACK.md` and replace `https://example.com` with your domain.)
+   (No Python? Open each `.html`, `sitemap.xml`, `robots.txt`, `llms.txt` and `docs/SEO-PACK.md` and replace `https://bmicalculatoronlinefree.com` with your domain.)
 3. **Upload everything** to the **root** of your host (Netlify, Vercel, Cloudflare Pages, GitHub Pages with a custom domain, or `public_html` on cPanel). Keep the folder structure exactly as listed below. Icons use root paths like `/favicon.ico`, so the site must live at the domain root.
 4. **Check it**: open `https://yourdomain.com/`, switch language, open `/es/`, `/ar/`, and `https://yourdomain.com/robots.txt` and `/sitemap.xml`.
 5. **Tell search engines**: add the site in Google Search Console and Bing Webmaster Tools and submit `https://yourdomain.com/sitemap.xml`. Test a page in Google's Rich Results Test.

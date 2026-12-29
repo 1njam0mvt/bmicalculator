@@ -1,17 +1,17 @@
-# BMI Calculator
+﻿# BMI Calculator
 > Free online BMI calculator for men, women and children. Enter height and weight in kg/cm or lb/ft to get BMI, healthy weight range, BMI Prime, Ponderal Index and the WHO adult or CDC child category. Available in 8 languages.
 
 Reviewed 21 November 2026. Medical information is general, not advice.
 
 ## Pages
-- [BMI Calculator: Free Online BMI for Men, Women & Kids](https://example.com/): en version
-- [Calculadora de IMC gratis: hombres, mujeres y niños](https://example.com/es/): es version
-- [BMI计算器：免费在线体质指数（男性、女性、儿童）](https://example.com/zh/): zh version
-- [BMI कैलकुलेटर: पुरुष, महिला और बच्चों के लिए मुफ़्त ऑनलाइन](https://example.com/hi/): hi version
-- [حاسبة مؤشر كتلة الجسم BMI مجانًا للرجال والنساء والأطفال](https://example.com/ar/): ar version
-- [Calculadora de IMC grátis: homens, mulheres e crianças](https://example.com/pt/): pt version
-- [Calculateur d'IMC gratuit : hommes, femmes et enfants](https://example.com/fr/): fr version
-- [BMI-Rechner kostenlos: Männer, Frauen und Kinder](https://example.com/de/): de version
+- [BMI Calculator: Free Online BMI for Men, Women & Kids](https://bmicalculatoronlinefree.com/): en version
+- [Calculadora de IMC gratis: hombres, mujeres y niÃ±os](https://bmicalculatoronlinefree.com/es/): es version
+- [BMIè®¡ç®—å™¨ï¼šå…è´¹åœ¨çº¿ä½“è´¨æŒ‡æ•°ï¼ˆç”·æ€§ã€å¥³æ€§ã€å„¿ç«¥ï¼‰](https://bmicalculatoronlinefree.com/zh/): zh version
+- [BMI à¤•à¥ˆà¤²à¤•à¥à¤²à¥‡à¤Ÿà¤°: à¤ªà¥à¤°à¥à¤·, à¤®à¤¹à¤¿à¤²à¤¾ à¤”à¤° à¤¬à¤šà¥à¤šà¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤®à¥à¤«à¤¼à¥à¤¤ à¤‘à¤¨à¤²à¤¾à¤‡à¤¨](https://bmicalculatoronlinefree.com/hi/): hi version
+- [Ø­Ø§Ø³Ø¨Ø© Ù…Ø¤Ø´Ø± ÙƒØªÙ„Ø© Ø§Ù„Ø¬Ø³Ù… BMI Ù…Ø¬Ø§Ù†Ù‹Ø§ Ù„Ù„Ø±Ø¬Ø§Ù„ ÙˆØ§Ù„Ù†Ø³Ø§Ø¡ ÙˆØ§Ù„Ø£Ø·ÙØ§Ù„](https://bmicalculatoronlinefree.com/ar/): ar version
+- [Calculadora de IMC grÃ¡tis: homens, mulheres e crianÃ§as](https://bmicalculatoronlinefree.com/pt/): pt version
+- [Calculateur d'IMC gratuit : hommes, femmes et enfants](https://bmicalculatoronlinefree.com/fr/): fr version
+- [BMI-Rechner kostenlos: MÃ¤nner, Frauen und Kinder](https://bmicalculatoronlinefree.com/de/): de version
 
 ## Key facts
 - Formula (metric): BMI = weight (kg) / height (m)^2. US units: 703 x pounds / inches^2.
