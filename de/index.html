@@ -168,6 +168,13 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}header{positio
     table td, table th { border-bottom: 1px solid var(--line) }
     .fq button { font: 500 16px/1.43 var(--sans) }
     .fq button[aria-selected=true] { color: var(--acc) }
+footer.stage, :root[data-theme=dark] footer.stage { background: #000 !important; color: #a3a3a3 }
+    footer.stage h4 { color: #fff }
+    footer.stage a { color: #a3a3a3 }
+    footer.stage a:hover { color: #fff }
+    footer.stage .fbase { border-top: 1px solid #262626 }
+    header .ib, header .ddb { flex: none }
+    header .w { row-gap: 8px }
 </style>
 </head>
 <body>
@@ -232,7 +239,58 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}header{positio
 <main id="tool" hidden><section class="stage hero"><div class="w"><p class="bc" id="bc"></p><h1 id="th1"></h1><p class="sub" id="tdesc"></p>
 <div class="grid"><div class="card tf"><p class="u" style="margin:0 0 14px">Modify the values and click Calculate.</p><div id="tin"></div><div class="act" id="tact"><button id="trun">Calculate</button><button class="s" id="trst">Reset</button><button class="s" id="tprint">Print</button></div></div><div class="card"><div id="tout"></div></div></div></div></section>
 <div class="rd"><section class="wide" id="tschw" hidden><h2>Schedule and chart</h2><div class="card sc" id="tsch"></div></section><section id="tabout"></section><section class="wide"><h2 id="trh">More calculators</h2><div class="hub" id="trel"></div></section></div></main>
-<footer class="stage"><div class="w"><span>BMI Calculator</span><p><strong>Medical disclaimer:</strong> information only, not medical advice. Talk to a doctor about your weight.</p><p>Sources: WHO (adult classes), CDC (BMI-for-age). Last reviewed 21 November 2026.</p></div></footer>
+
+    <div class="rd">
+      <section id="about">
+        <h2>About</h2>
+        <p>BMI Calculator Online Free is a free health tool for men, women and kids. Enter height and weight in kg/cm or ft/lb to get your Body Mass Index, healthy weight range, BMI Prime and Ponderal Index instantly, with WHO, CDC and Asian cut-offs. Available in 8 languages, works offline in your browser, and nothing you type is stored on a server.</p>
+      </section>
+      <section id="use-cases">
+        <h2>Use cases</h2>
+        <p>Check your own BMI before or after a diet or fitness plan; screen family members' healthy weight for their height; track kids and teens with CDC percentiles; use Asian/India cut-offs if you are more at risk of belly-fat health problems; and bring the result to your doctor as a quick screening number.</p>
+      </section>
+      <section id="features">
+        <h2>Features</h2>
+        <p>Metric (kg, cm), US (ft, in, lb) and unit conversion in one calculator; age 2&ndash;120 with CDC percentiles for children; male and female inputs; Asian cut-offs toggle; healthy weight range, BMI Prime, Ponderal Index and a colour-coded gauge; height-vs-weight chart; copy, print, save and share-link; dark mode; 8 languages.</p>
+      </section>
+      <section id="terms">
+        <h2>Terms &amp; Conditions</h2>
+        <p>By using this site you accept these terms. The service is provided free, "as is", for informational purposes only and is not medical advice, diagnosis or treatment. Always consult a qualified health professional about your results. You may use the tool personally and share its links; you may not resell, mirror or misrepresent the service. We may update these terms and the site at any time.</p>
+      </section>
+      <section id="privacy">
+        <h2>Privacy Policy</h2>
+        <p>We respect your privacy. All calculations run locally in your browser; your age, height and weight are never sent to or stored on our servers. Saved history lives only in your own browser storage and you can clear it anytime. We use privacy-friendly analytics (Google Tag Manager) to count anonymous page views and do not sell personal data. For any privacy question, contact <a href="mailto:support@upifix.in">support@upifix.in</a>.</p>
+      </section>
+    </div>
+    <footer class="stage"><div class="w"><span>BMI Calculator</span><p><strong>Medical disclaimer:</strong> information only, not medical advice. Talk to a doctor about your weight.</p><p>Sources: WHO (adult classes), CDC (BMI-for-age). Last reviewed 21 November 2026.</p>
+        <div class="fcols">
+          <div>
+            <h4>Company</h4>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#use-cases">Use cases</a>
+            <a href="mailto:support@upifix.in">Contact us</a>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <a href="#terms">Terms &amp; Conditions</a>
+            <a href="#privacy">Privacy Policy</a>
+          </div>
+          <div>
+            <h4>Popular</h4>
+            <a href="#calculator">BMI Calculator</a>
+            <a href="#bmi-chart">BMI Chart</a>
+            <a href="#healthy">Healthy Weight</a>
+            <a href="#all">All Calculators</a>
+          </div>
+          <div>
+            <h4>Languages</h4>
+            <a href="/">English</a><a href="/es/">Espa&ntilde;ol</a><a href="/zh/">中文</a><a href="/hi/">हिन्दी</a>
+            <a href="/ar/">العربية</a><a href="/pt/">Portugu&ecirc;s</a><a href="/fr/">Fran&ccedil;ais</a><a href="/de/">Deutsch</a>
+          </div>
+        </div>
+        <div class="fbase"><span>&copy; 2026 BMI Calculator Online Free</span><span>Support: <a href="mailto:support@upifix.in">support@upifix.in</a></span></div>
+      </div></footer>
 <script>
 const $=id=>document.getElementById(id),Z=["#5b8ff0","#6aa7ff","#7fb9d8","#34c28a","#f2b84b","#ee8a3f","#e0583f","#b8323f"],B=[16,17,18.5,25,30,35,40];
 const L={
@@ -504,5 +562,20 @@ window.__C=C;
 if(location.hash.length>1)route(location.hash.slice(1));
 })();
 </script>
+
+  <script>
+    (function () {
+      var h = document.querySelector("header .w"); if (!h) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "ib burger";
+      b.setAttribute("aria-label", "Menu"); b.setAttribute("aria-expanded", "false"); b.textContent = "\u2630";
+      var nav = document.querySelector("header nav");
+      h.insertBefore(b, h.querySelector(".dd"));
+      b.addEventListener("click", function () {
+        var open = document.body.classList.toggle("nav-open");
+        b.setAttribute("aria-expanded", open);
+      });
+      if (nav) nav.addEventListener("click", function (e) { if (e.target.closest("a")) { document.body.classList.remove("nav-open"); b.setAttribute("aria-expanded", "false"); } });
+    })();
+  </script>
 </body>
 </html>

@@ -1058,6 +1058,48 @@
     table td, table th { border-bottom: 1px solid var(--line) }
     .fq button { font: 500 16px/1.43 var(--sans) }
     .fq button[aria-selected=true] { color: var(--acc) }
+
+    /* ===== Layout v2: full-width, tighter gaps, mobile menu, footer ===== */
+    .w { max-width: 1560px; padding: 0 clamp(16px, 3vw, 40px) }
+    .rd section { max-width: min(1100px, 100%); padding: 48px 0 0 }
+    .rd section.wide { max-width: 1400px }
+    .rd section + section::before { margin: 0 0 48px }
+    .hero { padding: 32px 0 64px }
+    footer { margin-top: 48px }
+    .faq { grid-template-columns: 1fr 1.6fr }
+    /* burger */
+    .burger { display: none }
+    @media(max-width: 900px) {
+      .burger {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 44px; height: 44px; font-size: 20px; border-radius: var(--r-btn);
+        background: var(--card); color: var(--ink); border: 1px solid var(--line); cursor: pointer
+      }
+      header nav {
+        display: none; order: 6; flex-basis: 100%; flex-direction: column; gap: 0;
+        margin: 8px 0 0; padding: 6px; background: var(--card);
+        border: 1px solid var(--line); border-radius: var(--r-card); box-shadow: var(--shadow)
+      }
+      body.nav-open header nav { display: flex }
+      header nav a { padding: 12px 14px; font: 500 15px var(--sans); border-radius: var(--r-btn) }
+      header nav a:hover { background: var(--alt) }
+    }
+    /* footer columns */
+    .fcols { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px 32px; width: 100%; margin-top: 24px }
+    .fcols h4 { font: 600 .75rem/1.33 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: #fff; margin: 0 0 10px }
+    .fcols a { display: block; color: #a3a3a3; text-decoration: none; padding: 4px 0; font: 400 .875rem/1.43 var(--sans) }
+    .fcols a:hover { color: #fff; text-decoration: underline }
+    .fbase { width: 100%; margin-top: 24px; padding-top: 16px; border-top: 1px solid #222; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: #737373; font: 400 .8125rem/1.43 var(--sans) }
+    .fbase a { color: #a3a3a3 }
+    @media(max-width: 700px) { .fcols { grid-template-columns: 1fr 1fr } }
+
+    footer.stage, :root[data-theme=dark] footer.stage { background: #000 !important; color: #a3a3a3 }
+    footer.stage h4 { color: #fff }
+    footer.stage a { color: #a3a3a3 }
+    footer.stage a:hover { color: #fff }
+    footer.stage .fbase { border-top: 1px solid #262626 }
+    header .ib, header .ddb { flex: none }
+    header .w { row-gap: 8px }
   </style>
 </head>
 
@@ -1368,11 +1410,62 @@
       </section>
     </div>
   </main>
-  <footer class="stage">
+
+    <div class="rd">
+      <section id="about">
+        <h2>About</h2>
+        <p>BMI Calculator Online Free is a free health tool for men, women and kids. Enter height and weight in kg/cm or ft/lb to get your Body Mass Index, healthy weight range, BMI Prime and Ponderal Index instantly, with WHO, CDC and Asian cut-offs. Available in 8 languages, works offline in your browser, and nothing you type is stored on a server.</p>
+      </section>
+      <section id="use-cases">
+        <h2>Use cases</h2>
+        <p>Check your own BMI before or after a diet or fitness plan; screen family members' healthy weight for their height; track kids and teens with CDC percentiles; use Asian/India cut-offs if you are more at risk of belly-fat health problems; and bring the result to your doctor as a quick screening number.</p>
+      </section>
+      <section id="features">
+        <h2>Features</h2>
+        <p>Metric (kg, cm), US (ft, in, lb) and unit conversion in one calculator; age 2&ndash;120 with CDC percentiles for children; male and female inputs; Asian cut-offs toggle; healthy weight range, BMI Prime, Ponderal Index and a colour-coded gauge; height-vs-weight chart; copy, print, save and share-link; dark mode; 8 languages.</p>
+      </section>
+      <section id="terms">
+        <h2>Terms &amp; Conditions</h2>
+        <p>By using this site you accept these terms. The service is provided free, "as is", for informational purposes only and is not medical advice, diagnosis or treatment. Always consult a qualified health professional about your results. You may use the tool personally and share its links; you may not resell, mirror or misrepresent the service. We may update these terms and the site at any time.</p>
+      </section>
+      <section id="privacy">
+        <h2>Privacy Policy</h2>
+        <p>We respect your privacy. All calculations run locally in your browser; your age, height and weight are never sent to or stored on our servers. Saved history lives only in your own browser storage and you can clear it anytime. We use privacy-friendly analytics (Google Tag Manager) to count anonymous page views and do not sell personal data. For any privacy question, contact <a href="mailto:support@upifix.in">support@upifix.in</a>.</p>
+      </section>
+    </div>
+      <footer class="stage">
     <div class="w"><span>BMI Calculator</span>
       <p><strong>Medical disclaimer:</strong> information only, not medical advice. Talk to a doctor about your weight.
       </p>
       <p>Sources: WHO (adult classes), CDC (BMI-for-age). Last reviewed 21 November 2026.</p>
+    
+        <div class="fcols">
+          <div>
+            <h4>Company</h4>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#use-cases">Use cases</a>
+            <a href="mailto:support@upifix.in">Contact us</a>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <a href="#terms">Terms &amp; Conditions</a>
+            <a href="#privacy">Privacy Policy</a>
+          </div>
+          <div>
+            <h4>Popular</h4>
+            <a href="#calculator">BMI Calculator</a>
+            <a href="#bmi-chart">BMI Chart</a>
+            <a href="#healthy">Healthy Weight</a>
+            <a href="#all">All Calculators</a>
+          </div>
+          <div>
+            <h4>Languages</h4>
+            <a href="/">English</a><a href="/es/">Espa&ntilde;ol</a><a href="/zh/">中文</a><a href="/hi/">हिन्दी</a>
+            <a href="/ar/">العربية</a><a href="/pt/">Portugu&ecirc;s</a><a href="/fr/">Fran&ccedil;ais</a><a href="/de/">Deutsch</a>
+          </div>
+        </div>
+        <div class="fbase"><span>&copy; 2026 BMI Calculator Online Free</span><span>Support: <a href="mailto:support@upifix.in">support@upifix.in</a></span></div>
     </div>
   </footer>
   <script>
@@ -1685,6 +1778,25 @@
       $("tprint").onclick = () => print(); addEventListener("scroll", () => document.querySelector("header").classList.toggle("mini", scrollY > 60), { passive: true });
       window.__C = C;
       if (location.hash.length > 1) route(location.hash.slice(1));
+    })();
+  </script>
+<script>
+    (function () {
+      var h = document.querySelector("header .w"); if (!h) return;
+      if (h.querySelector(".burger")) return;
+      var b = document.createElement("button"); b.type = "button"; b.className = "ib burger";
+      b.setAttribute("aria-label", "Menu"); b.setAttribute("aria-expanded", "false"); b.textContent = "\u2630";
+      var nav = document.querySelector("header nav");
+      var dd = h.querySelector(".dd");
+      if (dd) h.insertBefore(b, dd); else h.appendChild(b);
+      b.addEventListener("click", function () {
+        var open = document.body.classList.toggle("nav-open");
+        b.setAttribute("aria-expanded", open ? "true" : "false");
+        b.textContent = open ? "\u2715" : "\u2630";
+      });
+      if (nav) nav.addEventListener("click", function (e) {
+        if (e.target.closest("a")) { document.body.classList.remove("nav-open"); b.setAttribute("aria-expanded", "false"); b.textContent = "\u2630"; }
+      });
     })();
   </script>
 </body>
