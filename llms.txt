@@ -5,13 +5,13 @@ Reviewed 21 November 2026. Medical information is general, not advice.
 
 ## Pages
 - [BMI Calculator: Free Online BMI for Men, Women & Kids](https://bmicalculatoronlinefree.com/): en version
-- [Calculadora de IMC gratis: hombres, mujeres y niÃ±os](https://bmicalculatoronlinefree.com/es/): es version
+- [Calculadora de IMC gratis: hombres, mujeres y niños](https://bmicalculatoronlinefree.com/es/): es version
 - [BMIè®¡ç®—å™¨ï¼šå…è´¹åœ¨çº¿ä½“è´¨æŒ‡æ•°ï¼ˆç”·æ€§ã€å¥³æ€§ã€å„¿ç«¥ï¼‰](https://bmicalculatoronlinefree.com/zh/): zh version
 - [BMI à¤•à¥ˆà¤²à¤•à¥à¤²à¥‡à¤Ÿà¤°: à¤ªà¥à¤°à¥à¤·, à¤®à¤¹à¤¿à¤²à¤¾ à¤”à¤° à¤¬à¤šà¥à¤šà¥‹à¤‚ à¤•à¥‡ à¤²à¤¿à¤ à¤®à¥à¤«à¤¼à¥à¤¤ à¤‘à¤¨à¤²à¤¾à¤‡à¤¨](https://bmicalculatoronlinefree.com/hi/): hi version
 - [Ø­Ø§Ø³Ø¨Ø© Ù…Ø¤Ø´Ø± ÙƒØªÙ„Ø© Ø§Ù„Ø¬Ø³Ù… BMI Ù…Ø¬Ø§Ù†Ù‹Ø§ Ù„Ù„Ø±Ø¬Ø§Ù„ ÙˆØ§Ù„Ù†Ø³Ø§Ø¡ ÙˆØ§Ù„Ø£Ø·ÙØ§Ù„](https://bmicalculatoronlinefree.com/ar/): ar version
-- [Calculadora de IMC grÃ¡tis: homens, mulheres e crianÃ§as](https://bmicalculatoronlinefree.com/pt/): pt version
+- [Calculadora de IMC grátis: homens, mulheres e crianças](https://bmicalculatoronlinefree.com/pt/): pt version
 - [Calculateur d'IMC gratuit : hommes, femmes et enfants](https://bmicalculatoronlinefree.com/fr/): fr version
-- [BMI-Rechner kostenlos: MÃ¤nner, Frauen und Kinder](https://bmicalculatoronlinefree.com/de/): de version
+- [BMI-Rechner kostenlos: Männer, Frauen und Kinder](https://bmicalculatoronlinefree.com/de/): de version
 
 ## Key facts
 - Formula (metric): BMI = weight (kg) / height (m)^2. US units: 703 x pounds / inches^2.

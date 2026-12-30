@@ -36,16 +36,16 @@ Brand searches (HDFC, HDFC Life, HDFC Ergo, Omni, Oxford) belong to other compan
 
 ### Spanish (`es`, dir=ltr)
 - URL: https://bmicalculatoronlinefree.com/es/
-- Title (51 chars): Calculadora de IMC gratis: hombres, mujeres y niÃ±os
-- Description (140 chars): Calculadora de IMC online y gratuita. Introduce estatura y peso (kg, cm, pies, libras) y obtÃ©n tu IMC, peso saludable y categorÃ­a OMS o CDC.
-- Keywords: calculadora de imc, calculadora imc online, calculadora de imc hombres, calculadora de imc mujeres, calculadora de imc niÃ±os, cÃ³mo calcular el imc, cÃ³mo saber mi imc, peso ideal segÃºn estatura, imc normal, fÃ³rmula del imc, calculadora imc kg y cm, calculadora imc con edad, imc asiÃ¡tico, tabla de imc
+- Title (51 chars): Calculadora de IMC gratis: hombres, mujeres y niños
+- Description (140 chars): Calculadora de IMC online y gratuita. Introduce estatura y peso (kg, cm, pies, libras) y obtén tu IMC, peso saludable y categoría OMS o CDC.
+- Keywords: calculadora de imc, calculadora imc online, calculadora de imc hombres, calculadora de imc mujeres, calculadora de imc niños, cómo calcular el imc, cómo saber mi imc, peso ideal según estatura, imc normal, fórmula del imc, calculadora imc kg y cm, calculadora imc con edad, imc asiático, tabla de imc
 - og:locale: es_ES
-- Popular searches: Calculadora de IMC para hombres | Calculadora de IMC para mujeres | Calculadora de IMC para niÃ±os | Calculadora de IMC kg y cm | Calculadora de IMC libras y pies | FÃ³rmula del IMC | Rango de IMC saludable | Calculadora de IMC asiÃ¡tica
+- Popular searches: Calculadora de IMC para hombres | Calculadora de IMC para mujeres | Calculadora de IMC para niños | Calculadora de IMC kg y cm | Calculadora de IMC libras y pies | Fórmula del IMC | Rango de IMC saludable | Calculadora de IMC asiática
 
 ### Chinese (`zh`, dir=ltr)
 - URL: https://bmicalculatoronlinefree.com/zh/
 - Title (25 chars): BMIè®¡ç®—å™¨ï¼šå…è´¹åœ¨çº¿ä½“è´¨æŒ‡æ•°ï¼ˆç”·æ€§ã€å¥³æ€§ã€å„¿ç«¥ï¼‰
-- Description (77 chars): å…è´¹åœ¨çº¿BMIè®¡ç®—å™¨ã€‚è¾“å…¥èº«é«˜ä½“é‡ï¼ˆkgã€cmã€è‹±å°ºã€ç£…ï¼‰ï¼Œå³å¾—BMIã€å¥åº·ä½“é‡èŒƒå›´ã€BMI PrimeåŠWHO/CDCåˆ†ç±»ï¼Œé€‚ç”¨äºŽæˆäººä¸Ž2â€“20å²å„¿ç«¥ã€‚
+- Description (77 chars): å…è´¹åœ¨çº¿BMIè®¡ç®—å™¨ã€‚è¾“å…¥èº«é«˜ä½“é‡ï¼ˆkgã€cmã€è‹±å°ºã€ç£…ï¼‰ï¼Œå³å¾—BMIã€å¥åº·ä½“é‡èŒƒå›´ã€BMI PrimeåŠWHO/CDCåˆ†ç±»ï¼Œé€‚ç”¨äºŽæˆäººä¸Ž2�€“20å²å„¿ç«¥ã€‚
 - Keywords: BMIè®¡ç®—å™¨, ä½“è´¨æŒ‡æ•°è®¡ç®—å™¨, BMIåœ¨çº¿è®¡ç®—, ç”·æ€§BMIè®¡ç®—å™¨, å¥³æ€§BMIè®¡ç®—å™¨, å„¿ç«¥BMIè®¡ç®—å™¨, BMIæ€Žä¹ˆç®—, BMIè®¡ç®—å…¬å¼, æ­£å¸¸BMIèŒƒå›´, æ ‡å‡†ä½“é‡è®¡ç®—, èº«é«˜ä½“é‡å¯¹ç…§è¡¨, äºšæ´²BMIæ ‡å‡†, BMIæŒ‡æ•°è¡¨
 - og:locale: zh_CN
 - Popular searches: ç”·æ€§BMIè®¡ç®—å™¨ | å¥³æ€§BMIè®¡ç®—å™¨ | å„¿ç«¥BMIè®¡ç®—å™¨ | BMIè®¡ç®—å™¨ï¼ˆå…¬æ–¤å’ŒåŽ˜ç±³ï¼‰ | BMIè®¡ç®—å™¨ï¼ˆç£…å’Œè‹±å°ºï¼‰ | BMIè®¡ç®—å…¬å¼ | å¥åº·BMIèŒƒå›´ | äºšæ´²BMIè®¡ç®—å™¨
@@ -68,27 +68,27 @@ Brand searches (HDFC, HDFC Life, HDFC Ergo, Omni, Oxford) belong to other compan
 
 ### Portuguese (`pt`, dir=ltr)
 - URL: https://bmicalculatoronlinefree.com/pt/
-- Title (54 chars): Calculadora de IMC grÃ¡tis: homens, mulheres e crianÃ§as
-- Description (142 chars): Calculadora de IMC online e grÃ¡tis. Informe altura e peso (kg, cm, pÃ©s, libras) e veja seu IMC, faixa de peso saudÃ¡vel e categoria OMS ou CDC.
-- Keywords: calculadora de imc, calculadora imc online, calculadora de imc homens, calculadora de imc mulheres, calculadora de imc crianÃ§as, como calcular o imc, qual meu imc, peso ideal pela altura, imc normal, fÃ³rmula do imc, calculadora imc kg e cm, imc com idade, imc asiÃ¡tico, tabela de imc
+- Title (54 chars): Calculadora de IMC grátis: homens, mulheres e crianças
+- Description (142 chars): Calculadora de IMC online e grátis. Informe altura e peso (kg, cm, pés, libras) e veja seu IMC, faixa de peso saudável e categoria OMS ou CDC.
+- Keywords: calculadora de imc, calculadora imc online, calculadora de imc homens, calculadora de imc mulheres, calculadora de imc crianças, como calcular o imc, qual meu imc, peso ideal pela altura, imc normal, fórmula do imc, calculadora imc kg e cm, imc com idade, imc asiático, tabela de imc
 - og:locale: pt_BR
-- Popular searches: Calculadora de IMC para homens | Calculadora de IMC para mulheres | Calculadora de IMC para crianÃ§as | Calculadora de IMC kg e cm | Calculadora de IMC libras e pÃ©s | FÃ³rmula do IMC | Faixa de IMC saudÃ¡vel | Calculadora de IMC asiÃ¡tica
+- Popular searches: Calculadora de IMC para homens | Calculadora de IMC para mulheres | Calculadora de IMC para crianças | Calculadora de IMC kg e cm | Calculadora de IMC libras e pés | Fórmula do IMC | Faixa de IMC saudável | Calculadora de IMC asiática
 
 ### French (`fr`, dir=ltr)
 - URL: https://bmicalculatoronlinefree.com/fr/
 - Title (53 chars): Calculateur d'IMC gratuit : hommes, femmes et enfants
-- Description (155 chars): Calculateur d'IMC gratuit en ligne. Saisissez taille et poids (kg, cm, pieds, livres) pour obtenir votre IMC, votre poids santÃ© et la catÃ©gorie OMS ou CDC.
-- Keywords: calculateur imc, calcul imc en ligne, calculateur d'imc homme, calculateur d'imc femme, calculateur imc enfant, comment calculer son imc, quel est mon imc, poids idÃ©al selon la taille, imc normal, formule imc, calcul imc kg et cm, imc avec Ã¢ge, imc asiatique, tableau imc
+- Description (155 chars): Calculateur d'IMC gratuit en ligne. Saisissez taille et poids (kg, cm, pieds, livres) pour obtenir votre IMC, votre poids santé et la catégorie OMS ou CDC.
+- Keywords: calculateur imc, calcul imc en ligne, calculateur d'imc homme, calculateur d'imc femme, calculateur imc enfant, comment calculer son imc, quel est mon imc, poids idéal selon la taille, imc normal, formule imc, calcul imc kg et cm, imc avec âge, imc asiatique, tableau imc
 - og:locale: fr_FR
 - Popular searches: Calculateur d'IMC homme | Calculateur d'IMC femme | Calculateur d'IMC enfant | Calcul IMC kg et cm | Calcul IMC livres et pieds | Formule de l'IMC | Plage d'IMC sain | Calculateur d'IMC asiatique
 
 ### German (`de`, dir=ltr)
 - URL: https://bmicalculatoronlinefree.com/de/
-- Title (48 chars): BMI-Rechner kostenlos: MÃ¤nner, Frauen und Kinder
-- Description (147 chars): Kostenloser BMI-Rechner online. GrÃ¶ÃŸe und Gewicht (kg, cm, ft, lb) eingeben und BMI, gesunden Gewichtsbereich und WHO- oder CDC-Kategorie erhalten.
-- Keywords: bmi rechner, bmi rechner online, bmi rechner mÃ¤nner, bmi rechner frauen, bmi rechner kinder, bmi berechnen, bmi formel, normalgewicht nach grÃ¶ÃŸe, idealgewicht, bmi tabelle, bmi rechner kg und cm, bmi rechner mit alter, asiatischer bmi
+- Title (48 chars): BMI-Rechner kostenlos: Männer, Frauen und Kinder
+- Description (147 chars): Kostenloser BMI-Rechner online. Grö�Ÿe und Gewicht (kg, cm, ft, lb) eingeben und BMI, gesunden Gewichtsbereich und WHO- oder CDC-Kategorie erhalten.
+- Keywords: bmi rechner, bmi rechner online, bmi rechner männer, bmi rechner frauen, bmi rechner kinder, bmi berechnen, bmi formel, normalgewicht nach grö�Ÿe, idealgewicht, bmi tabelle, bmi rechner kg und cm, bmi rechner mit alter, asiatischer bmi
 - og:locale: de_DE
-- Popular searches: BMI-Rechner fÃ¼r MÃ¤nner | BMI-Rechner fÃ¼r Frauen | BMI-Rechner fÃ¼r Kinder | BMI-Rechner kg und cm | BMI-Rechner Pfund und FuÃŸ | BMI-Formel | Gesunder BMI-Bereich | Asiatischer BMI-Rechner
+- Popular searches: BMI-Rechner für Männer | BMI-Rechner für Frauen | BMI-Rechner für Kinder | BMI-Rechner kg und cm | BMI-Rechner Pfund und Fu�Ÿ | BMI-Formel | Gesunder BMI-Bereich | Asiatischer BMI-Rechner
 
 ## 4. How it follows the guide
 - **SEO:** semantic HTML, one H1, unique title and description per language, canonical and hreflang (with x-default), sitemap, mobile-first layout, Core Web Vitals-friendly single file.
