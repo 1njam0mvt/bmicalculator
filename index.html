@@ -1100,7 +1100,14 @@
     footer.stage .fbase { border-top: 1px solid #262626 }
     header .ib, header .ddb { flex: none }
     header .w { row-gap: 8px }
-  </style>
+  
+    .lk th,.lk td{text-align:center;padding:6px 8px;white-space:nowrap}
+    .lk th:first-child,.lk td:first-child{text-align:left}
+    .lku{background:#5b8ff0;color:#fff}
+    .lkn{background:#2D8A5E;color:#fff}
+    .lko{background:#ee8a3f;color:#fff}
+    .lkb{background:#e0583f;color:#fff}
+</style>
   <style>
   .ddl{border-radius:12px}
   .fbrand{display:inline-flex;align-items:center;gap:8px;color:#a3a3a3;text-decoration:none;font:500 .875rem/1.43 var(--sans)}
@@ -1289,6 +1296,37 @@
         </div>
       </section>
       <section class="wide">
+        <h2>BMI lookup chart: height &times; weight</h2>
+        <p>Find your BMI without calculating: pick your height on the left and your weight across the top. Blue is underweight (BMI under 18.5), green is healthy (18.5&ndash;25), orange is overweight (25&ndash;30), red is obese (30 or more).</p>
+        <div class="card sc">
+          <table class="lk">
+            <thead>
+              <tr><th>Height</th><th>100 lb<br>45.4 kg</th><th>105 lb<br>47.6 kg</th><th>110 lb<br>49.9 kg</th><th>115 lb<br>52.2 kg</th><th>120 lb<br>54.4 kg</th><th>125 lb<br>56.7 kg</th><th>130 lb<br>59.0 kg</th><th>135 lb<br>61.2 kg</th><th>140 lb<br>63.5 kg</th><th>145 lb<br>65.8 kg</th><th>150 lb<br>68.0 kg</th><th>155 lb<br>70.3 kg</th><th>160 lb<br>72.6 kg</th><th>165 lb<br>74.8 kg</th><th>170 lb<br>77.1 kg</th><th>175 lb<br>79.4 kg</th><th>180 lb<br>81.6 kg</th><th>185 lb<br>83.9 kg</th><th>190 lb<br>86.2 kg</th><th>195 lb<br>88.5 kg</th><th>200 lb<br>90.7 kg</th><th>205 lb<br>93.0 kg</th><th>210 lb<br>95.3 kg</th><th>215 lb<br>97.5 kg</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">5'0" (152 cm)</th><td class="lkn">19.5</td><td class="lkn">20.5</td><td class="lkn">21.5</td><td class="lkn">22.5</td><td class="lkn">23.4</td><td class="lkn">24.4</td><td class="lko">25.4</td><td class="lko">26.4</td><td class="lko">27.3</td><td class="lko">28.3</td><td class="lko">29.3</td><td class="lkb">30.3</td><td class="lkb">31.2</td><td class="lkb">32.2</td><td class="lkb">33.2</td><td class="lkb">34.2</td><td class="lkb">35.2</td><td class="lkb">36.1</td><td class="lkb">37.1</td><td class="lkb">38.1</td><td class="lkb">39.1</td><td class="lkb">40.0</td><td class="lkb">41.0</td><td class="lkb">42.0</td></tr>
+              <tr><th scope="row">5'1" (155 cm)</th><td class="lkn">18.9</td><td class="lkn">19.8</td><td class="lkn">20.8</td><td class="lkn">21.7</td><td class="lkn">22.7</td><td class="lkn">23.6</td><td class="lkn">24.6</td><td class="lko">25.5</td><td class="lko">26.5</td><td class="lko">27.4</td><td class="lko">28.3</td><td class="lko">29.3</td><td class="lkb">30.2</td><td class="lkb">31.2</td><td class="lkb">32.1</td><td class="lkb">33.1</td><td class="lkb">34.0</td><td class="lkb">35.0</td><td class="lkb">35.9</td><td class="lkb">36.8</td><td class="lkb">37.8</td><td class="lkb">38.7</td><td class="lkb">39.7</td><td class="lkb">40.6</td></tr>
+              <tr><th scope="row">5'2" (157 cm)</th><td class="lku">18.3</td><td class="lkn">19.2</td><td class="lkn">20.1</td><td class="lkn">21.0</td><td class="lkn">21.9</td><td class="lkn">22.9</td><td class="lkn">23.8</td><td class="lkn">24.7</td><td class="lko">25.6</td><td class="lko">26.5</td><td class="lko">27.4</td><td class="lko">28.3</td><td class="lko">29.3</td><td class="lkb">30.2</td><td class="lkb">31.1</td><td class="lkb">32.0</td><td class="lkb">32.9</td><td class="lkb">33.8</td><td class="lkb">34.8</td><td class="lkb">35.7</td><td class="lkb">36.6</td><td class="lkb">37.5</td><td class="lkb">38.4</td><td class="lkb">39.3</td></tr>
+              <tr><th scope="row">5'3" (160 cm)</th><td class="lku">17.7</td><td class="lkn">18.6</td><td class="lkn">19.5</td><td class="lkn">20.4</td><td class="lkn">21.3</td><td class="lkn">22.1</td><td class="lkn">23.0</td><td class="lkn">23.9</td><td class="lkn">24.8</td><td class="lko">25.7</td><td class="lko">26.6</td><td class="lko">27.5</td><td class="lko">28.3</td><td class="lko">29.2</td><td class="lkb">30.1</td><td class="lkb">31.0</td><td class="lkb">31.9</td><td class="lkb">32.8</td><td class="lkb">33.7</td><td class="lkb">34.5</td><td class="lkb">35.4</td><td class="lkb">36.3</td><td class="lkb">37.2</td><td class="lkb">38.1</td></tr>
+              <tr><th scope="row">5'4" (163 cm)</th><td class="lku">17.2</td><td class="lku">18.0</td><td class="lkn">18.9</td><td class="lkn">19.7</td><td class="lkn">20.6</td><td class="lkn">21.5</td><td class="lkn">22.3</td><td class="lkn">23.2</td><td class="lkn">24.0</td><td class="lkn">24.9</td><td class="lko">25.7</td><td class="lko">26.6</td><td class="lko">27.5</td><td class="lko">28.3</td><td class="lko">29.2</td><td class="lkb">30.0</td><td class="lkb">30.9</td><td class="lkb">31.8</td><td class="lkb">32.6</td><td class="lkb">33.5</td><td class="lkb">34.3</td><td class="lkb">35.2</td><td class="lkb">36.0</td><td class="lkb">36.9</td></tr>
+              <tr><th scope="row">5'5" (165 cm)</th><td class="lku">16.6</td><td class="lku">17.5</td><td class="lku">18.3</td><td class="lkn">19.1</td><td class="lkn">20.0</td><td class="lkn">20.8</td><td class="lkn">21.6</td><td class="lkn">22.5</td><td class="lkn">23.3</td><td class="lkn">24.1</td><td class="lkn">25.0</td><td class="lko">25.8</td><td class="lko">26.6</td><td class="lko">27.5</td><td class="lko">28.3</td><td class="lko">29.1</td><td class="lko">30.0</td><td class="lkb">30.8</td><td class="lkb">31.6</td><td class="lkb">32.4</td><td class="lkb">33.3</td><td class="lkb">34.1</td><td class="lkb">34.9</td><td class="lkb">35.8</td></tr>
+              <tr><th scope="row">5'6" (168 cm)</th><td class="lku">16.1</td><td class="lku">16.9</td><td class="lku">17.8</td><td class="lkn">18.6</td><td class="lkn">19.4</td><td class="lkn">20.2</td><td class="lkn">21.0</td><td class="lkn">21.8</td><td class="lkn">22.6</td><td class="lkn">23.4</td><td class="lkn">24.2</td><td class="lko">25.0</td><td class="lko">25.8</td><td class="lko">26.6</td><td class="lko">27.4</td><td class="lko">28.2</td><td class="lko">29.1</td><td class="lko">29.9</td><td class="lkb">30.7</td><td class="lkb">31.5</td><td class="lkb">32.3</td><td class="lkb">33.1</td><td class="lkb">33.9</td><td class="lkb">34.7</td></tr>
+              <tr><th scope="row">5'7" (170 cm)</th><td class="lku">15.7</td><td class="lku">16.4</td><td class="lku">17.2</td><td class="lku">18.0</td><td class="lkn">18.8</td><td class="lkn">19.6</td><td class="lkn">20.4</td><td class="lkn">21.1</td><td class="lkn">21.9</td><td class="lkn">22.7</td><td class="lkn">23.5</td><td class="lkn">24.3</td><td class="lko">25.1</td><td class="lko">25.8</td><td class="lko">26.6</td><td class="lko">27.4</td><td class="lko">28.2</td><td class="lko">29.0</td><td class="lko">29.8</td><td class="lkb">30.5</td><td class="lkb">31.3</td><td class="lkb">32.1</td><td class="lkb">32.9</td><td class="lkb">33.7</td></tr>
+              <tr><th scope="row">5'8" (173 cm)</th><td class="lku">15.2</td><td class="lku">16.0</td><td class="lku">16.7</td><td class="lku">17.5</td><td class="lku">18.2</td><td class="lkn">19.0</td><td class="lkn">19.8</td><td class="lkn">20.5</td><td class="lkn">21.3</td><td class="lkn">22.0</td><td class="lkn">22.8</td><td class="lkn">23.6</td><td class="lkn">24.3</td><td class="lko">25.1</td><td class="lko">25.8</td><td class="lko">26.6</td><td class="lko">27.4</td><td class="lko">28.1</td><td class="lko">28.9</td><td class="lko">29.6</td><td class="lkb">30.4</td><td class="lkb">31.2</td><td class="lkb">31.9</td><td class="lkb">32.7</td></tr>
+              <tr><th scope="row">5'9" (175 cm)</th><td class="lku">14.8</td><td class="lku">15.5</td><td class="lku">16.2</td><td class="lku">17.0</td><td class="lku">17.7</td><td class="lku">18.5</td><td class="lkn">19.2</td><td class="lkn">19.9</td><td class="lkn">20.7</td><td class="lkn">21.4</td><td class="lkn">22.2</td><td class="lkn">22.9</td><td class="lkn">23.6</td><td class="lkn">24.4</td><td class="lko">25.1</td><td class="lko">25.8</td><td class="lko">26.6</td><td class="lko">27.3</td><td class="lko">28.1</td><td class="lko">28.8</td><td class="lko">29.5</td><td class="lkb">30.3</td><td class="lkb">31.0</td><td class="lkb">31.7</td></tr>
+              <tr><th scope="row">5'10" (178 cm)</th><td class="lku">14.3</td><td class="lku">15.1</td><td class="lku">15.8</td><td class="lku">16.5</td><td class="lku">17.2</td><td class="lku">17.9</td><td class="lkn">18.7</td><td class="lkn">19.4</td><td class="lkn">20.1</td><td class="lkn">20.8</td><td class="lkn">21.5</td><td class="lkn">22.2</td><td class="lkn">23.0</td><td class="lkn">23.7</td><td class="lkn">24.4</td><td class="lko">25.1</td><td class="lko">25.8</td><td class="lko">26.5</td><td class="lko">27.3</td><td class="lko">28.0</td><td class="lko">28.7</td><td class="lko">29.4</td><td class="lkb">30.1</td><td class="lkb">30.8</td></tr>
+              <tr><th scope="row">5'11" (180 cm)</th><td class="lku">13.9</td><td class="lku">14.6</td><td class="lku">15.3</td><td class="lku">16.0</td><td class="lku">16.7</td><td class="lku">17.4</td><td class="lku">18.1</td><td class="lkn">18.8</td><td class="lkn">19.5</td><td class="lkn">20.2</td><td class="lkn">20.9</td><td class="lkn">21.6</td><td class="lkn">22.3</td><td class="lkn">23.0</td><td class="lkn">23.7</td><td class="lkn">24.4</td><td class="lko">25.1</td><td class="lko">25.8</td><td class="lko">26.5</td><td class="lko">27.2</td><td class="lko">27.9</td><td class="lko">28.6</td><td class="lko">29.3</td><td class="lko">30.0</td></tr>
+              <tr><th scope="row">6'0" (183 cm)</th><td class="lku">13.6</td><td class="lku">14.2</td><td class="lku">14.9</td><td class="lku">15.6</td><td class="lku">16.3</td><td class="lku">17.0</td><td class="lku">17.6</td><td class="lku">18.3</td><td class="lkn">19.0</td><td class="lkn">19.7</td><td class="lkn">20.3</td><td class="lkn">21.0</td><td class="lkn">21.7</td><td class="lkn">22.4</td><td class="lkn">23.1</td><td class="lkn">23.7</td><td class="lkn">24.4</td><td class="lko">25.1</td><td class="lko">25.8</td><td class="lko">26.4</td><td class="lko">27.1</td><td class="lko">27.8</td><td class="lko">28.5</td><td class="lko">29.2</td></tr>
+              <tr><th scope="row">6'1" (185 cm)</th><td class="lku">13.2</td><td class="lku">13.9</td><td class="lku">14.5</td><td class="lku">15.2</td><td class="lku">15.8</td><td class="lku">16.5</td><td class="lku">17.2</td><td class="lku">17.8</td><td class="lku">18.5</td><td class="lkn">19.1</td><td class="lkn">19.8</td><td class="lkn">20.4</td><td class="lkn">21.1</td><td class="lkn">21.8</td><td class="lkn">22.4</td><td class="lkn">23.1</td><td class="lkn">23.7</td><td class="lkn">24.4</td><td class="lko">25.1</td><td class="lko">25.7</td><td class="lko">26.4</td><td class="lko">27.0</td><td class="lko">27.7</td><td class="lko">28.4</td></tr>
+              <tr><th scope="row">6'2" (188 cm)</th><td class="lku">12.8</td><td class="lku">13.5</td><td class="lku">14.1</td><td class="lku">14.8</td><td class="lku">15.4</td><td class="lku">16.0</td><td class="lku">16.7</td><td class="lku">17.3</td><td class="lku">18.0</td><td class="lkn">18.6</td><td class="lkn">19.3</td><td class="lkn">19.9</td><td class="lkn">20.5</td><td class="lkn">21.2</td><td class="lkn">21.8</td><td class="lkn">22.5</td><td class="lkn">23.1</td><td class="lkn">23.8</td><td class="lkn">24.4</td><td class="lko">25.0</td><td class="lko">25.7</td><td class="lko">26.3</td><td class="lko">27.0</td><td class="lko">27.6</td></tr>
+              <tr><th scope="row">6'3" (191 cm)</th><td class="lku">12.5</td><td class="lku">13.1</td><td class="lku">13.7</td><td class="lku">14.4</td><td class="lku">15.0</td><td class="lku">15.6</td><td class="lku">16.2</td><td class="lku">16.9</td><td class="lku">17.5</td><td class="lku">18.1</td><td class="lkn">18.7</td><td class="lkn">19.4</td><td class="lkn">20.0</td><td class="lkn">20.6</td><td class="lkn">21.2</td><td class="lkn">21.9</td><td class="lkn">22.5</td><td class="lkn">23.1</td><td class="lkn">23.7</td><td class="lkn">24.4</td><td class="lkn">25.0</td><td class="lko">25.6</td><td class="lko">26.2</td><td class="lko">26.9</td></tr>
+              <tr><th scope="row">6'4" (193 cm)</th><td class="lku">12.2</td><td class="lku">12.8</td><td class="lku">13.4</td><td class="lku">14.0</td><td class="lku">14.6</td><td class="lku">15.2</td><td class="lku">15.8</td><td class="lku">16.4</td><td class="lku">17.0</td><td class="lku">17.6</td><td class="lku">18.3</td><td class="lkn">18.9</td><td class="lkn">19.5</td><td class="lkn">20.1</td><td class="lkn">20.7</td><td class="lkn">21.3</td><td class="lkn">21.9</td><td class="lkn">22.5</td><td class="lkn">23.1</td><td class="lkn">23.7</td><td class="lkn">24.3</td><td class="lkn">25.0</td><td class="lko">25.6</td><td class="lko">26.2</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="wide">
         <h2>CDC children &amp; teens, 2–20</h2>
         <div class="card sc">
           <table>
@@ -1319,6 +1357,86 @@
           </table>
         </div>
         <p>CDC BMI-for-age growth charts (PDF, ages 2–20): <a href="https://www.cdc.gov/growthcharts/data/extended-bmi/bmi-age-percentiles-boys-z-scores.pdf">Boys</a> · <a href="https://www.cdc.gov/growthcharts/data/extended-bmi/BMI-Age-percentiles-GIRLS-Z-Scores.pdf">Girls</a> · <a href="https://www.cdc.gov/growthcharts/cdc-charts.htm">All CDC growth charts</a></p>
+      </section>
+
+<section class="wide">
+        <h2>Indian BMI percentiles for children, 5&ndash;18</h2>
+        <p>For Indian children, the Indian Academy of Pediatrics (IAP) 2015 growth charts are the reference. The tables below give the BMI at each percentile for boys and girls aged 5 to 18. The 23 Eq and 27 Eq columns are the BMI values that match an adult BMI of 23 (overweight) and 27 (obesity) &mdash; the IAP cut-offs for Indian children.</p>
+        <h3>Boys</h3>
+        <div class="card sc">
+          <table>
+            <thead>
+              <tr><th>Age</th><th>3rd</th><th>5th</th><th>10th</th><th>25th</th><th>50th</th><th>23 Eq</th><th>27 Eq</th><th>SD</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5</td><td>12.1</td><td>12.4</td><td>12.8</td><td>13.6</td><td>14.7</td><td>15.7</td><td>17.5</td><td>1.6</td></tr>
+              <tr><td>5.5</td><td>12.2</td><td>12.4</td><td>12.9</td><td>13.7</td><td>14.8</td><td>15.8</td><td>17.6</td><td>1.5</td></tr>
+              <tr><td>6</td><td>12.2</td><td>12.5</td><td>12.9</td><td>13.7</td><td>14.9</td><td>16.0</td><td>17.8</td><td>1.8</td></tr>
+              <tr><td>6.5</td><td>12.3</td><td>12.5</td><td>13.0</td><td>13.8</td><td>15.0</td><td>16.1</td><td>18.0</td><td>1.8</td></tr>
+              <tr><td>7</td><td>12.3</td><td>12.6</td><td>13.1</td><td>13.9</td><td>15.1</td><td>16.3</td><td>18.2</td><td>1.9</td></tr>
+              <tr><td>7.5</td><td>12.4</td><td>12.7</td><td>13.2</td><td>14.1</td><td>15.3</td><td>16.5</td><td>18.5</td><td>2.2</td></tr>
+              <tr><td>8</td><td>12.5</td><td>12.8</td><td>13.3</td><td>14.2</td><td>15.5</td><td>16.7</td><td>18.8</td><td>2.5</td></tr>
+              <tr><td>8.5</td><td>12.6</td><td>12.9</td><td>13.4</td><td>14.4</td><td>15.7</td><td>17.0</td><td>19.2</td><td>2.8</td></tr>
+              <tr><td>9</td><td>12.7</td><td>13.0</td><td>13.5</td><td>14.5</td><td>15.9</td><td>17.3</td><td>19.6</td><td>2.6</td></tr>
+              <tr><td>9.5</td><td>12.8</td><td>13.1</td><td>13.7</td><td>14.7</td><td>16.2</td><td>17.6</td><td>20.1</td><td>2.8</td></tr>
+              <tr><td>10</td><td>12.9</td><td>13.2</td><td>13.8</td><td>14.9</td><td>16.4</td><td>18.0</td><td>20.5</td><td>3.1</td></tr>
+              <tr><td>10.5</td><td>13.0</td><td>13.3</td><td>14.0</td><td>15.1</td><td>16.7</td><td>18.3</td><td>21.0</td><td>3.2</td></tr>
+              <tr><td>11</td><td>13.1</td><td>13.5</td><td>14.1</td><td>15.4</td><td>17.0</td><td>18.7</td><td>21.5</td><td>3.2</td></tr>
+              <tr><td>11.5</td><td>13.2</td><td>13.6</td><td>14.3</td><td>15.6</td><td>17.3</td><td>19.1</td><td>22.1</td><td>3.3</td></tr>
+              <tr><td>12</td><td>13.3</td><td>13.8</td><td>14.5</td><td>15.8</td><td>17.7</td><td>19.5</td><td>22.6</td><td>3.4</td></tr>
+              <tr><td>12.5</td><td>13.5</td><td>13.9</td><td>14.6</td><td>16.0</td><td>17.9</td><td>19.8</td><td>23.0</td><td>3.6</td></tr>
+              <tr><td>13</td><td>13.6</td><td>14.0</td><td>14.8</td><td>16.3</td><td>18.2</td><td>20.2</td><td>23.4</td><td>3.5</td></tr>
+              <tr><td>13.5</td><td>13.7</td><td>14.2</td><td>14.9</td><td>16.5</td><td>18.5</td><td>20.5</td><td>23.8</td><td>3.7</td></tr>
+              <tr><td>14</td><td>13.8</td><td>14.3</td><td>15.1</td><td>16.7</td><td>18.7</td><td>20.8</td><td>24.2</td><td>3.7</td></tr>
+              <tr><td>14.5</td><td>14.0</td><td>14.5</td><td>15.3</td><td>16.9</td><td>19.0</td><td>21.1</td><td>24.5</td><td>3.5</td></tr>
+              <tr><td>15</td><td>14.2</td><td>14.7</td><td>15.5</td><td>17.2</td><td>19.3</td><td>21.4</td><td>24.9</td><td>3.7</td></tr>
+              <tr><td>15.5</td><td>14.4</td><td>14.9</td><td>15.8</td><td>17.4</td><td>19.6</td><td>21.7</td><td>25.2</td><td>3.4</td></tr>
+              <tr><td>16</td><td>14.6</td><td>15.1</td><td>16.0</td><td>17.7</td><td>19.9</td><td>22.0</td><td>25.5</td><td>3.7</td></tr>
+              <tr><td>16.5</td><td>14.9</td><td>15.4</td><td>16.3</td><td>18.0</td><td>20.2</td><td>22.4</td><td>25.8</td><td>3.8</td></tr>
+              <tr><td>17</td><td>15.1</td><td>15.6</td><td>16.6</td><td>18.3</td><td>20.5</td><td>22.6</td><td>26.0</td><td>3.8</td></tr>
+              <tr><td>17.5</td><td>15.4</td><td>15.9</td><td>16.8</td><td>18.6</td><td>20.8</td><td>22.9</td><td>26.3</td><td>3.6</td></tr>
+              <tr><td>18</td><td>15.6</td><td>16.2</td><td>17.1</td><td>18.9</td><td>21.1</td><td>23.2</td><td>26.6</td><td>3.2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Girls</h3>
+        <div class="card sc">
+          <table>
+            <thead>
+              <tr><th>Age</th><th>3rd</th><th>5th</th><th>10th</th><th>25th</th><th>50th</th><th>23 Eq</th><th>27 Eq</th><th>SD</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5</td><td>11.9</td><td>12.1</td><td>12.5</td><td>13.3</td><td>14.3</td><td>15.5</td><td>18.0</td><td>1.4</td></tr>
+              <tr><td>5.5</td><td>11.9</td><td>12.2</td><td>12.6</td><td>13.4</td><td>14.4</td><td>15.7</td><td>18.3</td><td>1.7</td></tr>
+              <tr><td>6</td><td>12.0</td><td>12.2</td><td>12.7</td><td>13.5</td><td>14.5</td><td>15.9</td><td>18.6</td><td>1.7</td></tr>
+              <tr><td>6.5</td><td>12.1</td><td>12.3</td><td>12.8</td><td>13.6</td><td>14.7</td><td>16.1</td><td>18.9</td><td>2.0</td></tr>
+              <tr><td>7</td><td>12.1</td><td>12.4</td><td>12.8</td><td>13.7</td><td>14.9</td><td>16.4</td><td>19.3</td><td>2.1</td></tr>
+              <tr><td>7.5</td><td>12.2</td><td>12.5</td><td>12.9</td><td>13.9</td><td>15.1</td><td>16.6</td><td>19.7</td><td>2.2</td></tr>
+              <tr><td>8</td><td>12.3</td><td>12.6</td><td>13.1</td><td>14.0</td><td>15.3</td><td>16.9</td><td>20.1</td><td>2.3</td></tr>
+              <tr><td>8.5</td><td>12.3</td><td>12.7</td><td>13.2</td><td>14.2</td><td>15.6</td><td>17.2</td><td>20.5</td><td>2.7</td></tr>
+              <tr><td>9</td><td>12.4</td><td>12.8</td><td>13.3</td><td>14.4</td><td>15.8</td><td>17.6</td><td>21.0</td><td>2.7</td></tr>
+              <tr><td>9.5</td><td>12.5</td><td>12.9</td><td>13.5</td><td>14.6</td><td>16.1</td><td>18.0</td><td>21.4</td><td>2.8</td></tr>
+              <tr><td>10</td><td>12.7</td><td>13.1</td><td>13.7</td><td>14.9</td><td>16.5</td><td>18.4</td><td>21.9</td><td>2.9</td></tr>
+              <tr><td>10.5</td><td>12.8</td><td>13.2</td><td>13.9</td><td>15.2</td><td>16.8</td><td>18.8</td><td>22.5</td><td>3.1</td></tr>
+              <tr><td>11</td><td>13.0</td><td>13.4</td><td>14.1</td><td>15.5</td><td>17.2</td><td>19.3</td><td>23.0</td><td>3.1</td></tr>
+              <tr><td>11.5</td><td>13.2</td><td>13.7</td><td>14.4</td><td>15.8</td><td>17.6</td><td>19.8</td><td>23.6</td><td>3.3</td></tr>
+              <tr><td>12</td><td>13.4</td><td>13.9</td><td>14.7</td><td>16.1</td><td>18.0</td><td>20.2</td><td>24.1</td><td>3.2</td></tr>
+              <tr><td>12.5</td><td>13.7</td><td>14.2</td><td>15.0</td><td>16.5</td><td>18.4</td><td>20.7</td><td>24.7</td><td>3.3</td></tr>
+              <tr><td>13</td><td>13.9</td><td>14.4</td><td>15.2</td><td>16.8</td><td>18.8</td><td>21.1</td><td>25.2</td><td>3.2</td></tr>
+              <tr><td>13.5</td><td>14.1</td><td>14.6</td><td>15.5</td><td>17.1</td><td>19.1</td><td>21.5</td><td>25.6</td><td>3.5</td></tr>
+              <tr><td>14</td><td>14.3</td><td>14.9</td><td>15.7</td><td>17.3</td><td>19.4</td><td>21.8</td><td>25.9</td><td>3.4</td></tr>
+              <tr><td>14.5</td><td>14.5</td><td>15.1</td><td>16.0</td><td>17.6</td><td>19.7</td><td>22.0</td><td>26.2</td><td>3.3</td></tr>
+              <tr><td>15</td><td>14.7</td><td>15.2</td><td>16.1</td><td>17.8</td><td>19.9</td><td>22.3</td><td>26.3</td><td>3.4</td></tr>
+              <tr><td>15.5</td><td>14.9</td><td>15.4</td><td>16.3</td><td>18.0</td><td>20.1</td><td>22.4</td><td>26.4</td><td>3.1</td></tr>
+              <tr><td>16</td><td>15.0</td><td>15.6</td><td>16.5</td><td>18.2</td><td>20.3</td><td>22.6</td><td>26.5</td><td>3.1</td></tr>
+              <tr><td>16.5</td><td>15.2</td><td>15.8</td><td>16.7</td><td>18.4</td><td>20.4</td><td>22.8</td><td>26.6</td><td>3.2</td></tr>
+              <tr><td>17</td><td>15.4</td><td>16.0</td><td>16.9</td><td>18.6</td><td>20.6</td><td>22.9</td><td>26.7</td><td>3.0</td></tr>
+              <tr><td>17.5</td><td>15.5</td><td>16.1</td><td>17.1</td><td>18.7</td><td>20.8</td><td>23.1</td><td>26.7</td><td>3.1</td></tr>
+              <tr><td>18</td><td>15.7</td><td>16.3</td><td>17.3</td><td>18.9</td><td>21.0</td><td>23.2</td><td>26.8</td><td>3.6</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Source: Khadilkar V et al. Revised IAP growth charts for height, weight and body mass index for 5- to 18-year-old Indian children. <em>Indian Pediatrics</em> 2015;52:47&ndash;55, Tables VI and VII. <a href="https://indianpediatrics.net/jan2015/47.pdf">Read the paper (PDF)</a></p>
       </section>
 
       <section class="wide">
@@ -1352,6 +1470,32 @@
         <h3>Metric: 178 cm, 72.5 kg</h3><span class="fm">BMI = 72.5 ÷ 1.78² = 72.5 ÷ 3.168 = 22.9</span>
         <h3>BMI Prime</h3><span class="fm">BMI Prime = BMI ÷ 25 = 22.9 ÷ 25 = 0.92</span>
         <h3>Ponderal Index</h3><span class="fm">PI = kg ÷ m³ = 72.5 ÷ 1.78³ = 72.5 ÷ 5.640 = 12.9 kg/m³</span>
+      </section>
+
+<section>
+        <h2>Ponderal Index</h2>
+        <p>The Ponderal Index (PI), also called Rohrer&rsquo;s index or the corpulence index, relates weight to height cubed &mdash; BMI uses height squared. The calculator above shows your Ponderal Index with your result.</p>
+        <h3>Adult formula</h3><span class="fm">PI = kg &divide; m&sup3; = 72.5 &divide; 1.78&sup3; = 72.5 &divide; 5.640 = 12.9 kg/m&sup3;</span>
+        <h3>Newborn formula</h3><span class="fm">PI = 100 &times; weight (g) &divide; length (cm)&sup3; = 100 &times; 3,300 &divide; 50&sup3; = 330,000 &divide; 125,000 = 2.64</span>
+        <p>For term newborns, 2.2&ndash;3.0 is the usual range. The newborn scale is the adult scale divided by 10.</p>
+        <h3>Ponderal Index categories (adults)</h3>
+        <div class="card sc">
+          <table>
+            <thead>
+              <tr>
+                <th>Category</th>
+                <th>Ponderal Index (kg/m&sup3;)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Severe underweight</td><td>Under 8</td></tr>
+              <tr><td>Underweight</td><td>8 &ndash; 11</td></tr>
+              <tr><td>Normal</td><td>11 &ndash; 15</td></tr>
+              <tr><td>Overweight</td><td>15 &ndash; 17</td></tr>
+              <tr><td>Obese</td><td>17 and above</td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section class="wide" id="all">
