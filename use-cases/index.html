@@ -560,8 +560,8 @@
       justify-content: space-between;
       gap: 20px;
       flex-wrap: wrap;
-      padding-top: 32px;
-      padding-bottom: 48px;
+      padding-top: 20px;
+      padding-bottom: 28px;
       font-size: 13px;
       color: var(--mut);
       border-top: 1px solid var(--line)
@@ -1063,11 +1063,11 @@
       header nav a:hover { background: var(--alt) }
     }
     /* footer columns */
-    .fcols { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px 32px; width: 100%; margin-top: 24px }
+    .fcols { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px 32px; width: 100%; margin-top: 16px }
     .fcols h4 { font: 600 .75rem/1.33 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: #fff; margin: 0 0 10px }
-    .fcols a { display: block; color: #a3a3a3; text-decoration: none; padding: 4px 0; font: 400 .875rem/1.43 var(--sans) }
+    .fcols a { display: block; color: #fff; text-decoration: none; padding: 4px 0; font: 700 .875rem/1.43 var(--sans) }
     .fcols a:hover { color: #fff; text-decoration: underline }
-    .fbase { width: 100%; margin-top: 24px; padding-top: 16px; border-top: 1px solid #222; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: #737373; font: 400 .8125rem/1.43 var(--sans) }
+    .fbase { width: 100%; margin-top: 16px; padding-top: 12px; border-top: 1px solid #222; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: #737373; font: 400 .8125rem/1.43 var(--sans) }
     .fbase a { color: #a3a3a3 }
     @media(max-width: 700px) { .fcols { grid-template-columns: 1fr 1fr } }
 
@@ -1078,6 +1078,20 @@
     footer.stage .fbase { border-top: 1px solid #262626 }
     header .ib, header .ddb { flex: none }
     header .w { row-gap: 8px }
+  /* header search overlay */
+    #hs{display:inline-flex;align-items:center;justify-content:center}
+    #hs svg{width:20px;height:20px;display:block}
+    #sov{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.5);display:flex;justify-content:center;align-items:flex-start;padding:88px 16px 16px}
+    #sov[hidden]{display:none}
+    .sov-box{width:100%;max-width:560px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+    #sq{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);font:500 16px var(--sans);padding:16px 18px;outline:none}
+    #sr{list-style:none;margin:0;padding:8px;max-height:50vh;overflow:auto}
+    #sr li a{display:block;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font:700 15px var(--sans)}
+    #sr li a:hover,#sr li a:focus{background:var(--alt)}
+    #sr li a.soon{color:var(--ink)}
+    #sn{margin:0;padding:16px 18px;color:var(--mut);font:400 14px var(--sans)}
+    .fbrand-top{display:inline-flex;align-items:center;gap:10px;font:700 1rem/1.43 var(--sans);color:#fff}
+    .fbrand-top svg{height:22px;width:auto;fill:currentColor;fill-rule:evenodd}
   </style>
   <style>
 /* Subpage containers: rounded cards, reference style (background/border/radius/shadow only; text colors unchanged) */
@@ -1098,7 +1112,7 @@
 .pcard h3{margin-top:0}
 .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:700px){.fgrid{grid-template-columns:1fr}}
-.fbrand{display:inline-flex;align-items:center;gap:8px;color:#a3a3a3;text-decoration:none;font:500 .875rem/1.43 var(--sans)}
+.fbrand{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:700 .875rem/1.43 var(--sans)}
 .fbrand:hover{color:#fff}
 .fbrand svg{height:18px;width:auto;fill:currentColor;fill-rule:evenodd}
 .ddl{border-radius:12px}
@@ -1136,9 +1150,17 @@
           </svg></button>
         <ul class="ddl" id="ddl" role="listbox" aria-label="Language" hidden></ul>
       </div>
+      <button class="ib" id="hs" aria-label="Search calculators" aria-expanded="false" aria-controls="sov"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></button>
       <button class="ib" id="th" aria-label="Toggle theme">◐</button>
     </div>
   </header>
+  <div id="sov" hidden>
+    <div class="sov-box" role="dialog" aria-modal="true" aria-label="Search calculators">
+      <input id="sq" type="search" placeholder="Search calculators" aria-label="Search calculators" autocomplete="off">
+      <ul id="sr" role="listbox" aria-label="Calculator results"></ul>
+      <p id="sn" hidden>No calculators match your search.</p>
+    </div>
+  </div>
 <div class="rd">
   <section>
     <h1>Use cases</h1>
@@ -1172,7 +1194,10 @@
   </section>
 </div>
 <footer class="stage">
-    <div class="w"><span>BMI Calculator</span>
+    <div class="w"><span class="fbrand-top"><svg viewBox="0 0 512 512" aria-hidden="true">
+          <path
+            d="M96,209 95,210 95,301 137,301 138,300 143,299 147,295 149,290 149,281 147,276 143,272 139,270 135,270 134,269 119,269 118,268 116,268 111,263 109,258 109,244 111,239 117,234 120,234 121,233 137,233 141,231 144,227 144,223 145,222 144,216 141,212 137,210 133,210 132,209ZM428,169 446,169 453,172 456,175 458,179 458,186 459,187 459,324 458,325 458,331 457,332 457,334 451,340 446,342 428,342 427,341 425,341 419,337 416,332 416,328 415,327 415,184 416,183 416,179 418,175 421,172ZM210,175 213,172 220,169 238,169 246,172 253,179 255,183 259,187 261,191 286,224 298,242 302,245 311,233 313,229 319,222 321,218 333,203 335,199 347,184 349,180 357,172 364,169 382,169 383,170 388,171 394,177 394,179 395,180 395,185 396,186 396,325 395,326 395,331 393,335 386,341 383,341 382,342 365,342 360,340 354,333 354,331 353,330 353,293 352,292 353,291 352,290 352,253 353,252 352,242 353,241 352,241 345,252 332,269 318,290 312,295 310,295 306,297 296,297 289,294 280,284 278,280 275,277 273,273 270,270 266,263 263,260 257,250 250,241 250,328 249,329 249,332 247,336 244,339 237,342 220,342 212,338 209,334 208,329 207,328 207,182ZM60,171 65,170 66,169 142,169 143,170 147,170 148,171 154,172 164,177 176,188 181,195 186,208 187,222 186,223 186,229 185,230 184,235 180,243 175,248 175,250 182,257 188,267 188,269 190,273 190,277 191,278 191,298 190,299 190,302 189,303 188,308 182,319 172,330 165,335 159,338 157,338 150,341 145,341 144,342 67,342 59,339 55,335 53,330 53,324 52,323 52,186 53,185 53,181 55,176ZM40,27 27,40 15,57 11,65 11,67 8,72 8,74 4,84 4,88 3,89 3,93 2,94 2,100 1,101 1,409 2,410 3,422 4,423 4,426 5,427 5,430 6,431 8,439 17,457 29,473 45,488 57,496 69,502 71,502 74,504 76,504 80,506 83,506 88,508 93,508 94,509 101,509 102,510 409,510 410,509 417,509 418,508 427,507 428,506 434,505 440,502 442,502 459,493 471,484 484,471 496,454 506,431 506,428 508,423 508,418 509,417 509,411 510,410 510,101 509,100 509,94 508,93 508,89 507,88 506,81 505,80 503,72 501,69 501,67 493,52 484,40 471,27 454,15 434,6 431,6 430,5 423,4 422,3 418,3 417,2 411,2 410,1 101,1 100,2 94,2 93,3 84,4 80,6 77,6 69,10 67,10 52,18Z" />
+        </svg>BMI Calculator</span>
       <p><strong>Medical disclaimer:</strong> information only, not medical advice. Talk to a doctor about your weight.
       </p>
       <p>Sources: WHO (adult classes), CDC (BMI-for-age). Last reviewed 21 November 2026.</p>
@@ -1210,6 +1235,7 @@
         </svg><span>BMI Calculator</span></a></div>
     </div>
   </footer>
+  <div class="hub" id="hub" hidden><div><h3>Financial Calculators</h3><a href="/#mortgage-calculator" class="">Mortgage Calculator</a><a href="/#loan-calculator" class="">Loan Calculator</a><a href="/#auto-loan-calculator" class="">Auto Loan Calculator</a><a href="/#interest-calculator" class="">Interest Calculator</a><a href="/#payment-calculator" class="">Payment Calculator</a><a href="/#retirement-calculator" class="">Retirement Calculator</a><a href="/#amortization-calculator" class="">Amortization Calculator</a><a href="/#investment-calculator" class="">Investment Calculator</a><a href="/#currency-calculator" class="">Currency Calculator</a><a href="/#inflation-calculator" class="">Inflation Calculator</a><a href="/#finance-calculator" class="soon">Finance Calculator</a><a href="/#mortgage-payoff-calculator" class="">Mortgage Payoff Calculator</a><a href="/#income-tax-calculator" class="">Income Tax Calculator</a><a href="/#compound-interest-calculator" class="">Compound Interest Calculator</a><a href="/#salary-calculator" class="">Salary Calculator</a><a href="/#401k-calculator" class="">401K Calculator</a><a href="/#interest-rate-calculator" class="soon">Interest Rate Calculator</a><a href="/#sales-tax-calculator" class="">Sales Tax Calculator</a><a href="/#house-affordability-calculator" class="">House Affordability Calculator</a><a href="/#savings-calculator" class="">Savings Calculator</a><a href="/#rent-calculator" class="">Rent Calculator</a><a href="/#marriage-tax-calculator" class="soon">Marriage Tax Calculator</a><a href="/#estate-tax-calculator" class="soon">Estate Tax Calculator</a><a href="/#pension-calculator" class="soon">Pension Calculator</a><a href="/#social-security-calculator" class="soon">Social Security Calculator</a><a href="/#annuity-calculator" class="soon">Annuity Calculator</a><a href="/#annuity-payout-calculator" class="soon">Annuity Payout Calculator</a><a href="/#credit-card-calculator" class="">Credit Card Calculator</a><a href="/#credit-cards-payoff-calculator" class="">Credit Cards Payoff Calculator</a><a href="/#debt-payoff-calculator" class="">Debt Payoff Calculator</a><a href="/#debt-consolidation-calculator" class="soon">Debt Consolidation Calculator</a><a href="/#repayment-calculator" class="">Repayment Calculator</a><a href="/#student-loan-calculator" class="">Student Loan Calculator</a><a href="/#college-cost-calculator" class="soon">College Cost Calculator</a><a href="/#simple-interest-calculator" class="">Simple Interest Calculator</a><a href="/#cd-calculator" class="">CD Calculator</a><a href="/#bond-calculator" class="">Bond Calculator</a><a href="/#mutual-fund-calculator" class="">Mutual Fund Calculator</a><a href="/#roth-ira-calculator" class="">Roth IRA Calculator</a><a href="/#ira-calculator" class="">IRA Calculator</a><a href="/#rmd-calculator" class="soon">RMD Calculator</a><a href="/#vat-calculator" class="">VAT Calculator</a><a href="/#cash-back-or-low-interest-calculator" class="soon">Cash Back or Low Interest Calculator</a><a href="/#auto-lease-calculator" class="soon">Auto Lease Calculator</a><a href="/#depreciation-calculator" class="">Depreciation Calculator</a><a href="/#average-return-calculator" class="">Average Return Calculator</a><a href="/#margin-calculator" class="">Margin Calculator</a><a href="/#discount-calculator" class="">Discount Calculator</a><a href="/#business-loan-calculator" class="">Business Loan Calculator</a><a href="/#debt-to-income-ratio-calculator" class="">Debt-to-Income Ratio Calculator</a><a href="/#real-estate-calculator" class="">Real Estate Calculator</a><a href="/#take-home-paycheck-calculator" class="soon">Take-Home-Paycheck Calculator</a><a href="/#personal-loan-calculator" class="">Personal Loan Calculator</a><a href="/#boat-loan-calculator" class="">Boat Loan Calculator</a><a href="/#lease-calculator" class="soon">Lease Calculator</a><a href="/#refinance-calculator" class="">Refinance Calculator</a><a href="/#budget-calculator" class="">Budget Calculator</a><a href="/#rental-property-calculator" class="soon">Rental Property Calculator</a><a href="/#irr-calculator" class="soon">IRR Calculator</a><a href="/#roi-calculator" class="">ROI Calculator</a><a href="/#apr-calculator" class="">APR Calculator</a><a href="/#fha-loan-calculator" class="">FHA Loan Calculator</a><a href="/#va-mortgage-calculator" class="">VA Mortgage Calculator</a><a href="/#home-equity-loan-calculator" class="">Home Equity Loan Calculator</a><a href="/#heloc-calculator" class="">HELOC Calculator</a><a href="/#down-payment-calculator" class="">Down Payment Calculator</a><a href="/#rent-vs-buy-calculator" class="">Rent vs. Buy Calculator</a><a href="/#payback-period-calculator" class="">Payback Period Calculator</a><a href="/#present-value-calculator" class="">Present Value Calculator</a><a href="/#future-value-calculator" class="">Future Value Calculator</a><a href="/#commission-calculator" class="">Commission Calculator</a><a href="/#mortgage-calculator-uk" class="">Mortgage Calculator UK</a><a href="/#canadian-mortgage-calculator" class="">Canadian Mortgage Calculator</a><a href="/#mortgage-amortization-calculator" class="">Mortgage Amortization Calculator</a><a href="/#percent-off-calculator" class="">Percent Off Calculator</a></div><div><h3>Fitness & Health Calculators</h3><a href="/#bmi-calculator" class="">BMI Calculator</a><a href="/#calorie-calculator" class="">Calorie Calculator</a><a href="/#body-fat-calculator" class="">Body Fat Calculator</a><a href="/#bmr-calculator" class="">BMR Calculator</a><a href="/#macro-calculator" class="">Macro Calculator</a><a href="/#ideal-weight-calculator" class="">Ideal Weight Calculator</a><a href="/#pregnancy-calculator" class="">Pregnancy Calculator</a><a href="/#pregnancy-weight-gain-calculator" class="soon">Pregnancy Weight Gain Calculator</a><a href="/#pregnancy-conception-calculator" class="">Pregnancy Conception Calculator</a><a href="/#due-date-calculator" class="">Due Date Calculator</a><a href="/#pace-calculator" class="">Pace Calculator</a><a href="/#army-body-fat-calculator" class="">Army Body Fat Calculator</a><a href="/#carbohydrate-calculator" class="">Carbohydrate Calculator</a><a href="/#lean-body-mass-calculator" class="">Lean Body Mass Calculator</a><a href="/#healthy-weight-calculator" class="">Healthy Weight Calculator</a><a href="/#calories-burned-calculator" class="">Calories Burned Calculator</a><a href="/#one-rep-max-calculator" class="">One Rep Max Calculator</a><a href="/#target-heart-rate-calculator" class="">Target Heart Rate Calculator</a><a href="/#protein-calculator" class="">Protein Calculator</a><a href="/#fat-intake-calculator" class="">Fat Intake Calculator</a><a href="/#tdee-calculator" class="">TDEE Calculator</a><a href="/#ovulation-calculator" class="">Ovulation Calculator</a><a href="/#conception-calculator" class="">Conception Calculator</a><a href="/#period-calculator" class="">Period Calculator</a><a href="/#gfr-calculator" class="">GFR Calculator</a><a href="/#body-type-calculator" class="soon">Body Type Calculator</a><a href="/#body-surface-area-calculator" class="">Body Surface Area Calculator</a><a href="/#bac-calculator" class="">BAC Calculator</a><a href="/#anorexic-bmi-calculator" class="soon">Anorexic BMI Calculator</a><a href="/#weight-watcher-points-calculator" class="soon">Weight Watcher Points Calculator</a><a href="/#overweight-calculator" class="soon">Overweight Calculator</a></div><div><h3>Math Calculators</h3><a href="/#scientific-calculator" class="">Scientific Calculator</a><a href="/#fraction-calculator" class="">Fraction Calculator</a><a href="/#percentage-calculator" class="">Percentage Calculator</a><a href="/#triangle-calculator" class="">Triangle Calculator</a><a href="/#volume-calculator" class="">Volume Calculator</a><a href="/#standard-deviation-calculator" class="">Standard Deviation Calculator</a><a href="/#random-number-generator" class="">Random Number Generator</a><a href="/#number-sequence-calculator" class="">Number Sequence Calculator</a><a href="/#percent-error-calculator" class="">Percent Error Calculator</a><a href="/#exponent-calculator" class="">Exponent Calculator</a><a href="/#binary-calculator" class="">Binary Calculator</a><a href="/#hex-calculator" class="">Hex Calculator</a><a href="/#half-life-calculator" class="">Half-Life Calculator</a><a href="/#quadratic-formula-calculator" class="">Quadratic Formula Calculator</a><a href="/#slope-calculator" class="">Slope Calculator</a><a href="/#log-calculator" class="">Log Calculator</a><a href="/#area-calculator" class="">Area Calculator</a><a href="/#sample-size-calculator" class="">Sample Size Calculator</a><a href="/#probability-calculator" class="">Probability Calculator</a><a href="/#statistics-calculator" class="">Statistics Calculator</a><a href="/#mean-median-mode-range-calculator" class="">Mean, Median, Mode, Range Calculator</a><a href="/#permutation-and-combination-calculator" class="">Permutation and Combination Calculator</a><a href="/#z-score-calculator" class="">Z-score Calculator</a><a href="/#confidence-interval-calculator" class="">Confidence Interval Calculator</a><a href="/#ratio-calculator" class="">Ratio Calculator</a><a href="/#distance-calculator" class="">Distance Calculator</a><a href="/#circle-calculator" class="">Circle Calculator</a><a href="/#surface-area-calculator" class="">Surface Area Calculator</a><a href="/#pythagorean-theorem-calculator" class="">Pythagorean Theorem Calculator</a><a href="/#right-triangle-calculator" class="">Right Triangle Calculator</a><a href="/#root-calculator" class="">Root Calculator</a><a href="/#least-common-multiple-calculator" class="">Least Common Multiple Calculator</a><a href="/#greatest-common-factor-calculator" class="">Greatest Common Factor Calculator</a><a href="/#factor-calculator" class="">Factor Calculator</a><a href="/#rounding-calculator" class="">Rounding Calculator</a><a href="/#matrix-calculator" class="">Matrix Calculator</a><a href="/#scientific-notation-calculator" class="">Scientific Notation Calculator</a><a href="/#big-number-calculator" class="soon">Big Number Calculator</a><a href="/#prime-factorization-calculator" class="">Prime Factorization Calculator</a><a href="/#common-factor-calculator" class="">Common Factor Calculator</a><a href="/#basic-calculator" class="">Basic Calculator</a><a href="/#long-division-calculator" class="">Long Division Calculator</a><a href="/#average-calculator" class="">Average Calculator</a><a href="/#p-value-calculator" class="">P-value Calculator</a></div><div><h3>Other Calculators</h3><a href="/#age-calculator" class="">Age Calculator</a><a href="/#date-calculator" class="">Date Calculator</a><a href="/#time-calculator" class="">Time Calculator</a><a href="/#hours-calculator" class="">Hours Calculator</a><a href="/#gpa-calculator" class="">GPA Calculator</a><a href="/#grade-calculator" class="">Grade Calculator</a><a href="/#height-calculator" class="soon">Height Calculator</a><a href="/#concrete-calculator" class="">Concrete Calculator</a><a href="/#ip-subnet-calculator" class="">IP Subnet Calculator</a><a href="/#bra-size-calculator" class="soon">Bra Size Calculator</a><a href="/#password-generator" class="">Password Generator</a><a href="/#dice-roller" class="">Dice Roller</a><a href="/#conversion-calculator" class="">Conversion Calculator</a><a href="/#fuel-cost-calculator" class="">Fuel Cost Calculator</a><a href="/#voltage-drop-calculator" class="soon">Voltage Drop Calculator</a><a href="/#btu-calculator" class="soon">BTU Calculator</a><a href="/#square-footage-calculator" class="">Square Footage Calculator</a><a href="/#time-card-calculator" class="">Time Card Calculator</a><a href="/#time-zone-calculator" class="soon">Time Zone Calculator</a><a href="/#love-calculator" class="">Love Calculator</a><a href="/#gdp-calculator" class="">GDP Calculator</a><a href="/#gas-mileage-calculator" class="">Gas Mileage Calculator</a><a href="/#horsepower-calculator" class="">Horsepower Calculator</a><a href="/#engine-horsepower-calculator" class="">Engine Horsepower Calculator</a><a href="/#stair-calculator" class="">Stair Calculator</a><a href="/#resistor-calculator" class="soon">Resistor Calculator</a><a href="/#ohms-law-calculator" class="">Ohms Law Calculator</a><a href="/#electricity-calculator" class="">Electricity Calculator</a><a href="/#shoe-size-conversion" class="soon">Shoe Size Conversion</a><a href="/#tip-calculator" class="">Tip Calculator</a><a href="/#mileage-calculator" class="">Mileage Calculator</a><a href="/#density-calculator" class="">Density Calculator</a><a href="/#mass-calculator" class="">Mass Calculator</a><a href="/#weight-calculator" class="">Weight Calculator</a><a href="/#speed-calculator" class="">Speed Calculator</a><a href="/#molarity-calculator" class="">Molarity Calculator</a><a href="/#molecular-weight-calculator" class="soon">Molecular Weight Calculator</a><a href="/#roman-numeral-converter" class="">Roman Numeral Converter</a><a href="/#golf-handicap-calculator" class="soon">Golf Handicap Calculator</a><a href="/#sleep-calculator" class="">Sleep Calculator</a><a href="/#tire-size-calculator" class="soon">Tire Size Calculator</a><a href="/#roofing-calculator" class="soon">Roofing Calculator</a><a href="/#tile-calculator" class="">Tile Calculator</a><a href="/#mulch-calculator" class="">Mulch Calculator</a><a href="/#gravel-calculator" class="">Gravel Calculator</a><a href="/#wind-chill-calculator" class="">Wind Chill Calculator</a><a href="/#heat-index-calculator" class="">Heat Index Calculator</a><a href="/#dew-point-calculator" class="">Dew Point Calculator</a><a href="/#bandwidth-calculator" class="">Bandwidth Calculator</a><a href="/#base64-encode-decode" class="">Base64 Encode / Decode</a><a href="/#url-encode-decode" class="">URL Encode / Decode</a><a href="/#time-duration-calculator" class="">Time Duration Calculator</a><a href="/#day-counter" class="">Day Counter</a><a href="/#day-of-the-week-calculator" class="">Day of the Week Calculator</a></div></div>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -1244,5 +1270,39 @@
   });
 })();
 </script>
+<script>
+    (function () {
+      var b = document.getElementById("hs"), ov = document.getElementById("sov"),
+          q = document.getElementById("sq"), r = document.getElementById("sr"),
+          n = document.getElementById("sn");
+      if (!b || !ov || !q || !r || !n) return;
+      function links() { return Array.prototype.slice.call(document.querySelectorAll("#hub a")); }
+      function render() {
+        var v = q.value.trim().toLowerCase();
+        var m = links().filter(function (a) { return !v || a.textContent.toLowerCase().indexOf(v) > -1; });
+        var total = m.length;
+        r.innerHTML = "";
+        m.forEach(function (a) {
+          var li = document.createElement("li");
+          var c = a.cloneNode(true);
+          c.removeAttribute("hidden");
+          li.appendChild(c);
+          r.appendChild(li);
+        });
+        n.hidden = total > 0;
+      }
+      function open(o) {
+        ov.hidden = !o;
+        b.setAttribute("aria-expanded", o ? "true" : "false");
+        if (o) { q.value = ""; render(); q.focus(); document.body.style.overflow = "hidden"; }
+        else { document.body.style.overflow = ""; q.blur(); }
+      }
+      b.addEventListener("click", function () { open(ov.hidden); });
+      q.addEventListener("input", render);
+      ov.addEventListener("click", function (e) { if (e.target === ov) open(false); });
+      r.addEventListener("click", function (e) { if (e.target.closest("a")) open(false); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !ov.hidden) open(false); });
+    })();
+  </script>
 </body>
 </html>
