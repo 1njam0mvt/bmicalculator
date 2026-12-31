@@ -1133,6 +1133,18 @@
 .ddb{border-radius:999px}
 .card{border-radius:16px}
 .ddl{border-radius:12px}
+
+  /* Real photos */
+  .ph{width:100%;height:auto;border-radius:12px;display:block;margin-bottom:12px}
+  .hero-photo{width:100%;max-width:760px;height:auto;border-radius:16px;display:block;margin:28px auto 0;box-shadow:var(--shadow)}
+  .rel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .rel{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card);color:var(--ink);text-decoration:none}
+  .rel img{width:100%;height:150px;object-fit:cover;display:block}
+  .rel b{display:block;padding:12px 14px 4px;font:700 1rem/1.4 var(--sans)}
+  .rel span{display:block;padding:0 14px 14px;color:var(--mut);font:400 .875rem/1.5 var(--sans)}
+  .rel:hover{border-color:var(--acc)}
+  .risk-list{margin:0 0 12px;padding-left:20px}
+  .risk-list li{margin:4px 0}
 </style>
 </head>
 
@@ -1253,6 +1265,7 @@
             <ul id="hist"></ul>
           </div>
         </div>
+      <figure style="margin:0"><img class="hero-photo" src="/img/bmi-man-fruit-tape.webp" alt="A man checking his BMI on a laptop with fresh fruit and a measuring tape" width="1344" height="756"></figure>
       </div>
     </section>
 
@@ -1466,14 +1479,31 @@
         <h2>Health risks</h2>
         <div class="cols">
           <div class="card">
+            <img class="ph" src="/img/woman-weighing-scale.webp" alt="A woman stepping onto a weighing scale" loading="lazy" width="1344" height="756">
             <h3>If overweight</h3>
-            <p>Higher risk of hypertension, type 2 diabetes, cardiovascular disease, stroke, sleep apnea and
-              osteoarthritis (CDC).</p>
+            <p>Carrying extra weight raises the risk of several health problems (CDC):</p>
+            <ul class="risk-list">
+              <li>High blood pressure (hypertension)</li>
+              <li>Type 2 diabetes</li>
+              <li>Heart disease and stroke</li>
+              <li>Sleep apnea</li>
+              <li>Osteoarthritis (worn joints)</li>
+              <li>High cholesterol and fatty liver disease</li>
+            </ul>
           </div>
           <div class="card">
+            <img class="ph" src="/img/doctor-bmi-chart.webp" alt="A doctor showing a BMI chart on a tablet to a patient" loading="lazy" width="1344" height="756">
             <h3>If underweight</h3>
-            <p>Higher risk of malnutrition, anemia, osteoporosis and weaker immune function. Unexplained low weight
-              deserves a doctor's visit.</p>
+            <p>Being well below a healthy weight also carries risks:</p>
+            <ul class="risk-list">
+              <li>Malnutrition and vitamin deficiencies</li>
+              <li>Anemia (low iron)</li>
+              <li>Osteoporosis and fragile bones</li>
+              <li>Weaker immune function</li>
+              <li>Fertility problems</li>
+              <li>Slower wound healing</li>
+            </ul>
+            <p>Unexplained low weight deserves a doctor's visit.</p>
           </div>
         </div>
       </section>
@@ -1621,6 +1651,31 @@
       <section id="privacy">
         <h2>Privacy Policy</h2>
         <p>We respect your privacy. All calculations run locally in your browser; your age, height and weight are never sent to or stored on our servers. Saved history lives only in your own browser storage and you can clear it anytime. We use privacy-friendly analytics (Google Tag Manager) to count anonymous page views and do not sell personal data. For any privacy question, contact <a href="mailto:support@bmicalculatoronlinefree.com">support@bmicalculatoronlinefree.com</a>.</p>
+      </section>
+      <section>
+        <h2>People like you also read</h2>
+        <div class="rel-grid">
+          <a class="rel" href="/#retirement-calculator">
+            <img src="/img/retirement-couple-tablet.webp" alt="A couple planning retirement on a tablet" loading="lazy" width="1344" height="756">
+            <b>Retirement Calculator</b>
+            <span>Work out how much to save each month to retire comfortably.</span>
+          </a>
+          <a class="rel" href="/#compound-interest-calculator">
+            <img src="/img/compound-interest-laptop.webp" alt="A laptop showing compound interest growth charts" loading="lazy" width="1344" height="756">
+            <b>Compound Interest Calculator</b>
+            <span>See how your savings grow year after year with compound interest.</span>
+          </a>
+          <a class="rel" href="/#mortgage-calculator">
+            <img src="/img/mortgage-couple-house.webp" alt="A couple checking a mortgage calculator on a laptop" loading="lazy" width="1344" height="756">
+            <b>Mortgage Calculator</b>
+            <span>Estimate your monthly home loan payment before you buy.</span>
+          </a>
+          <a class="rel" href="/#ideal-weight-calculator">
+            <img src="/img/fitness-waist-phone.webp" alt="A woman measuring her waist with a phone showing a BMI gauge" loading="lazy" width="1344" height="756">
+            <b>Ideal Weight Calculator</b>
+            <span>Find the healthy weight range for your height.</span>
+          </a>
+        </div>
       </section>
     </div>
       <footer class="stage">
