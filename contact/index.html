@@ -1042,7 +1042,8 @@
     .rd section { max-width: min(1100px, 100%); padding: 48px 0 0 }
     .rd section.wide { max-width: 1400px }
     .rd section + section::before { margin: 0 0 48px }
-    .hero { padding: 32px 0 64px }
+    .hero { padding: 12px 0 64px }
+    .hero h1 { margin-top: 0 }
     footer { margin-top: 48px }
     .faq { grid-template-columns: 1fr 1.6fr }
     /* burger */
@@ -1055,7 +1056,7 @@
       }
       header nav {
         display: none; order: 6; flex-basis: 100%; flex-direction: column; gap: 0;
-        margin: 8px 0 0; padding: 6px; background: var(--card);
+        margin: 8px 0 0; padding: 6px; background: var(--card); background: color-mix(in srgb, var(--card) 86%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
         border: 1px solid var(--line); border-radius: var(--r-card); box-shadow: var(--shadow)
       }
       body.nav-open header nav { display: flex }
@@ -1253,6 +1254,8 @@
     bb.setAttribute("aria-label","Menu");bb.setAttribute("aria-expanded","false");bb.textContent="\u2630";
     bb.onclick=function(){var o=document.body.classList.toggle("nav-open");bb.setAttribute("aria-expanded",o)};
     h.appendChild(bb);
+    document.addEventListener("click",function(e){if(!document.body.classList.contains("nav-open"))return;if(e.target.closest("header nav")||e.target.closest(".burger"))return;document.body.classList.remove("nav-open");bb.setAttribute("aria-expanded","false");});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"&&document.body.classList.contains("nav-open")){document.body.classList.remove("nav-open");bb.setAttribute("aria-expanded","false");}});
   }
   document.querySelectorAll(".acc-card>button").forEach(function(btn){
     btn.addEventListener("click",function(){
