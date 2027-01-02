@@ -1023,6 +1023,7 @@
     body { font: 400 16px/1.5 var(--sans); letter-spacing: 0; color: var(--body) }
     h1 { font: 700 clamp(40px, 8vw, 48px)/1 var(--sans); letter-spacing: -.025em; color: var(--ink) }
     h2 { font: 600 clamp(24px, 4vw, 24px)/1.33 var(--sans); letter-spacing: 0; color: var(--ink) }
+    .hbg { background: var(--alt); background: color-mix(in srgb, var(--acc) 15%, transparent); border-radius: 12px; padding: 18px 22px }
     h3 { font: 600 16px/1.33 var(--sans); color: var(--ink) }
     .sub { font: 400 18px/1.56 var(--sans); color: var(--mut); font-size: 1.125rem }
     .hero { position: relative; overflow: hidden }
@@ -1286,7 +1287,7 @@
 
     <div class="rd">
       <section class="wide" id="bmi-chart">
-        <h2 data-i="chh">Height vs weight chart</h2>
+        <h2 data-i="chh" class="hbg">Height vs weight chart</h2>
         <div class="card"><svg class="ch" id="chart" viewBox="0 0 420 300" role="img"
             aria-label="Height versus weight chart with BMI zones; the white dot marks your result"></svg></div>
       </section>
@@ -1331,7 +1332,7 @@
       </section>
 
       <section class="wide" id="healthy">
-        <h2>Healthy weight by height</h2>
+        <h2 class="hbg">Healthy weight by height</h2>
         <div class="card sc">
           <table>
             <thead>
@@ -1532,7 +1533,7 @@
       </section>
 
       <section id="formula">
-        <h2>How to work out your BMI</h2>
+        <h2 class="hbg">How to work out your BMI</h2>
         <h3>US units: 5'10", 160 lb</h3><span class="fm">BMI = 703 — 160 ÷ 70² = 112,480 ÷ 4,900 = 22.96 ≈
           23.0</span>
         <h3>Metric: 178 cm, 72.5 kg</h3><span class="fm">BMI = 72.5 ÷ 1.78² = 72.5 ÷ 3.168 = 22.9</span>
@@ -1567,7 +1568,7 @@
       </section>
 
       <section class="wide" id="all">
-        <h2>All calculators</h2>
+        <h2 class="hbg">All calculators</h2>
         <p class="meta" id="hubn">170 of 204 calculators work today. Greyed names open a "coming soon" page.</p>
         <div class="tf"><input id="q" type="search" placeholder="Search calculators" aria-label="Search calculators">
         </div>
