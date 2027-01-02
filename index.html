@@ -1077,9 +1077,9 @@
         background: var(--card); color: var(--ink); border: 1px solid var(--line); cursor: pointer
       }
       header nav {
-        display: none; order: 6; flex-basis: 100%; flex-direction: column; gap: 0;
-        margin: 8px 0 0; padding: 6px; background: var(--card); background: color-mix(in srgb, var(--card) 86%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-        border: 1px solid var(--line); border-radius: var(--r-card); box-shadow: var(--shadow)
+        display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0;
+        padding: 10px clamp(16px, 3vw, 40px) 14px; background: var(--card); background: color-mix(in srgb, var(--card) 86%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line); box-shadow: var(--shadow); z-index: 60
       }
       body.nav-open header nav { display: flex }
       header nav a { padding: 12px 14px; font: 500 15px var(--sans); border-radius: var(--r-btn) }
@@ -2068,7 +2068,6 @@
       b.addEventListener("click", function () {
         var open = document.body.classList.toggle("nav-open");
         b.setAttribute("aria-expanded", open ? "true" : "false");
-        b.textContent = open ? "\u2715" : "\u2630";
       });
       if (nav) nav.addEventListener("click", function (e) {
         if (e.target.closest("a")) { document.body.classList.remove("nav-open"); b.setAttribute("aria-expanded", "false"); b.textContent = "\u2630"; }
@@ -2083,6 +2082,11 @@
           document.body.classList.remove("nav-open"); b.setAttribute("aria-expanded", "false"); b.textContent = "\u2630";
         }
       });
+      window.addEventListener("scroll", function () {
+        if (document.body.classList.contains("nav-open")) {
+          document.body.classList.remove("nav-open"); b.setAttribute("aria-expanded", "false"); b.textContent = "\u2630";
+        }
+      }, { passive: true });
     })();
   </script>
   <script>

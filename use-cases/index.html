@@ -1055,9 +1055,9 @@
         background: var(--card); color: var(--ink); border: 1px solid var(--line); cursor: pointer
       }
       header nav {
-        display: none; order: 6; flex-basis: 100%; flex-direction: column; gap: 0;
-        margin: 8px 0 0; padding: 6px; background: var(--card); background: color-mix(in srgb, var(--card) 86%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-        border: 1px solid var(--line); border-radius: var(--r-card); box-shadow: var(--shadow)
+        display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0;
+        padding: 10px clamp(16px, 3vw, 40px) 14px; background: var(--card); background: color-mix(in srgb, var(--card) 86%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line); box-shadow: var(--shadow); z-index: 60
       }
       body.nav-open header nav { display: flex }
       header nav a { padding: 12px 14px; font: 500 15px var(--sans); border-radius: var(--r-btn) }
@@ -1263,6 +1263,7 @@
     h.appendChild(bb);
     document.addEventListener("click",function(e){if(!document.body.classList.contains("nav-open"))return;if(e.target.closest("header nav")||e.target.closest(".burger"))return;document.body.classList.remove("nav-open");bb.setAttribute("aria-expanded","false");});
     document.addEventListener("keydown",function(e){if(e.key==="Escape"&&document.body.classList.contains("nav-open")){document.body.classList.remove("nav-open");bb.setAttribute("aria-expanded","false");}});
+    window.addEventListener("scroll",function(){if(document.body.classList.contains("nav-open")){document.body.classList.remove("nav-open");bb.setAttribute("aria-expanded","false");}},{passive:true});
   }
   document.querySelectorAll(".acc-card>button").forEach(function(btn){
     btn.addEventListener("click",function(){
