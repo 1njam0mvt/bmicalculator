@@ -2064,8 +2064,7 @@
       var b = document.createElement("button"); b.type = "button"; b.className = "ib burger";
       b.setAttribute("aria-label", "Menu"); b.setAttribute("aria-expanded", "false"); b.textContent = "\u2630";
       var nav = document.querySelector("header nav");
-      var dd = h.querySelector(".dd");
-      if (dd) h.insertBefore(b, dd); else h.appendChild(b);
+      h.appendChild(b);
       b.addEventListener("click", function () {
         var open = document.body.classList.toggle("nav-open");
         b.setAttribute("aria-expanded", open ? "true" : "false");
